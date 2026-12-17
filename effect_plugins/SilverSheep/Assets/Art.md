@@ -1,0 +1,15 @@
+# Silver Sheep — Sheep.png
+
+Built-in ImageGen, transparent background
+
+Wide landscape, aspect ratio 2:1. Original silkscreen illustration for a boutique shoegaze fuzz pedal, isolated transparent background. One irresistibly charming sleepy silver ram with closed smiling eyes and small curved pink cheeks, black charcoal face, little floppy ears and large curled silver horns, floating horizontally reclining in an enormous fluffy cloud of its own silver wool. Facing slightly left towards viewer, tiny black hooves. Distinct graphic silhouette. Delicate icy white highlights and silver-grey tufts with lavender shadows in the wool. Several whimsical long wispy clouds swirl on the left and right, two thin orbital rings, small dusty pink four-point stars and a single small crescent moon. Original Japanese dream pop record sleeve meets vintage psychedelic woodcut, beautiful bold midnight indigo ink outlines, finely etched curly strokes and restrained halftone shading, limited palette of cool silver, white, indigo and blush pink. Isolated standalone die cut vignette with transparent negative space all around. Wide and low horizontal composition with sheep centered, everything fully inside frame. No text or letters, no pedal, no hardware, no frame or box, no background scene.
+
+## Poses.png
+
+Built-in ImageGen, reference Sheep.png, transparent background
+
+Edit the reference as a transparent 2 by 2 SPRITE SHEET, wide landscape 2:1 overall. Four isolated full cutout assets for a guitar fuzz pedal. Perfectly equal width columns, equal height rows, with generous transparent padding between quadrants and a transparent border, no overlap, no cropping. Match the reference's etched midnight blue and silver vintage etching style, pink ring, black face, silver curled horns, large soft sheep made of silvery curly wool with hooves, star accents and wispy little clouds. Each sprite must be twice as wide as tall. Preserve its identity. No labels, no text, no grid, no background.
+Top LEFT quadrant: same ram on its silver fleece, same pose and pink orbit as reference but with visibly OPEN half-lidded white sleepy eyes and big dark pupils staring at us, a lazy little grin.
+Top RIGHT quadrant: this same ram as an angry mischievous little demon with two extra bright red pointed devil horns above the curled silver horns, scowling slanted glowing coral eyes, open angry mouth with tiny fangs, tiny lightning bolts, same pink orbit and wool.
+Bottom LEFT quadrant: the ram in a completely different sleeping pose curled up on its side, head resting on folded hooves, eyes gently closed in downward curves, wearing an indigo nightcap with white star patterns and pompom, a crescent moon behind it, no letters.
+Bottom RIGHT quadrant: just a separate single large horizontal tuft of curly silver wool in a puffy silhouette like a swirling wool cloud, for layering behind the other sheep. Only the silver fleece cloud here, no animal, no face or horns, no orbit, no stars. All on true alpha transparency.

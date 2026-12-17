@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "plugin": "Silver Sheep",
+  "version": "0.1.2",
+  "kind": "effect",
+  "parameters": [
+    {"id":"volume","name":"Volume","type":"float","min":0,"max":1,"step":0.001,"skew":1,"default":0.5,"unit":"%","description":"Output level. Zero mutes the effect."},
+    {"id":"tone","name":"Tone","type":"float","min":0,"max":1,"step":0.001,"skew":1,"default":0.45,"unit":"%","description":"Blend bass and treble branches from dark to bright."},
+    {"id":"sustain","name":"Sustain","type":"float","min":0,"max":1,"step":0.001,"skew":1,"default":0.72,"unit":"%","description":"Increase drive and sustain."},
+    {"id":"mids","name":"Mids","type":"float","min":0,"max":1,"step":0.001,"skew":1,"default":0.5,"unit":"%","description":"Deep scoop to mid boost. Centre preserves the original tone network."},
+    {"id":"cloud","name":"Cloud","type":"float","min":0,"max":1,"step":0.001,"skew":1,"default":0,"unit":"%","description":"Add bass, redistribute drive, compress and soften treble. Zero disables Cloud."},
+    {"id":"mode","name":"Mode","type":"choice","choices":["Velvet","Wool","Riot"],"default":0,"description":"Smooth transistor, bass-heavy transistor or op-amp fuzz."},
+    {"id":"bypass","name":"Bypass","type":"bool","default":false,"description":"Pass the latency-aligned dry input when enabled."},
+    {"id":"oversampling","name":"Oversampling","type":"choice","choices":["Off","4x","8x"],"default":1,"description":"Select native rate, four or eight times oversampling."},
+    {"id":"toneBypass","name":"Tone Bypass","type":"bool","default":false,"description":"Bypass the passive Tone network in any voice. Fuzz, Mids, Cloud and Volume remain active."}
+  ]
+}
