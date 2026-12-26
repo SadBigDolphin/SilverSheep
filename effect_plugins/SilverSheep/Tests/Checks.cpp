@@ -550,6 +550,7 @@ int main(int argc,char** argv) try
     const auto out=File::getSpecialLocation(File::currentExecutableFile).getSiblingFile("checks");
     check(out.createDirectory().wasOk(),"Output dir");
     Processor p;
+    check(p.state.getRawParameterValue("oversampling")->load()==0, "Oversampling must start off");
     manifest(p,root.getChildFile("parameters.json"));
     views(out);
     partitions();

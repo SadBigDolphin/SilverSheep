@@ -13,7 +13,7 @@ struct Definition
 inline constexpr Definition definitions[count] {
     {"volume","Volume",.50f}, {"tone","Tone",.45f}, {"sustain","Sustain",.72f},
     {"mids","Mids",.50f}, {"cloud","Cloud",.0f}, {"mode","Mode",0},
-    {"bypass","Bypass",0}, {"oversampling","Oversampling",1},
+    {"bypass","Bypass",0}, {"oversampling","Oversampling",0},
     {"toneBypass","Tone Bypass",0}
 };
 inline constexpr const char* modes[] {"Velvet","Wool","Riot"};

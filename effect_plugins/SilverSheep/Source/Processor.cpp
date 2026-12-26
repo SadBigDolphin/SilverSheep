@@ -85,7 +85,7 @@ void Processor::setStateInformation(const void* data,int size)
         auto restored = ValueTree::fromXml(*xml);
         for (const auto& d : definitions)
             if (!restored.getChildWithProperty("id",d.id).isValid())
-                restored.appendChild(ValueTree("PARAM", {{"id",d.id},{"value",d.initial}}),nullptr);
+                restored.appendChild(ValueTree("PARAM", {{"id",d.id},{"value",&d == &definitions[oversampling] ? 1.f : d.initial}}),nullptr);
         state.replaceState(restored);
     }
 }
